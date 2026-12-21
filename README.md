@@ -1,7 +1,5 @@
-# PixLite Mk3 DAW Plug-in
+# PixLite Mk3 DAW plug-in
 
-[Watch the Waveform session and explore the SHOWTime Studio projects](https://advatekcommunitylabs.github.io/pixlite-mk3/).
+The website has moved to [advatekcommunitylabs.github.io/daw-plugin](https://advatekcommunitylabs.github.io/daw-plugin/). This repository keeps the original links and downloads working.
 
-This repository hosts the public site and demo assets. The plug-in is in private beta. [Request access](https://advatekcommunitylabs.github.io/pixlite-mk3/#downloads) with your operating system and DAW version.
-
-Project photography is credited in the site’s project gallery. The Inter licence is included in assets/Inter-OFL.txt.
+[Website source](https://github.com/advatekcommunitylabs/daw-plugin) · [Plug-in source](https://github.com/advatekcommunitylabs/PixLite-SHOWTime-DAW)
