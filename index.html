@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://advatekcommunitylabs.github.io/pixlite-mk3/">
+<meta name="description" content="Place PixLite Mk3 lighting scenes on your music timeline. Watch a 48-second Waveform recording, follow the first cue guide and explore the Community Labs plug-in.">
+<title>PixLite Mk3 DAW Plug-in | Advatek Community Labs</title>
+<link rel="icon" href="./assets/beat.svg">
+<link rel="stylesheet" href="./styles.css">
+
+<script src="./app.js?mix=grime" defer></script>
+</head>
+<body>
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.7A1.4 1.4 0 0 1 8.1 3.5l12 7.3a1.4 1.4 0 0 1 0 2.4l-12 7.3A1.4 1.4 0 0 1 6 19.3Z"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="5" stroke-linecap="butt" d="M7 4v16M17 4v16"/></symbol>
+ <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></symbol>
+ <symbol id="moon" viewBox="0 0 24 24"><path d="M21 13.4A9.3 9.3 0 0 1 10.6 3 9.3 9.3 0 1 0 21 13.4Z"/></symbol>
+ <symbol id="ext" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+ <symbol id="arr" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+ <symbol id="chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+ <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+ <symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3ZM16 8a6 6 0 0 1 0 8m2.5-11a10 10 0 0 1 0 14"/></symbol>
+ <symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3Zm13 1 5 5m0-5-5 5"/></symbol>
+ <symbol id="wave" viewBox="0 0 30 24"><path stroke-width="2.6" d="M2 10v4M7 6v12m5-16v20m5-15v10m5-13v16m5-10v4"/></symbol>
+ <symbol id="stack" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></symbol>
+ <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .5C5.5.5.3 5.8.3 12.3c0 5.2 3.3 9.6 8 11.1.6.1.8-.2.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.2-3.1 0 0 1-.4 3.2 1.2a11 11 0 0 1 5.9 0C17.4 5 18.4 5.3 18.4 5.3c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.3.8 1.1.8 2.2v3.2c0 .4.2.7.8.6a11.7 11.7 0 0 0 8-11.1C24 5.8 18.6.5 12 .5Z"/></symbol>
+</svg>
+<a class="skip" href="#overview">Skip to content</a>
+<header>
+ <div class="wrap top">
+  <a class="brand" href="#overview" aria-label="Advatek Community Labs home"><img src="./assets/advatek.png" alt="Advatek Community Labs" width="540" height="200"></a>
+  <nav id="nav" aria-label="Main"><a href="#overview" aria-current="location">Overview</a><a href="#start">Getting started</a><a href="#tutorials">Tutorials</a><a href="#downloads">Downloads</a><a href="#faq">FAQ</a></nav>
+  <div class="tools">
+   <button class="icon" id="theme" aria-label="Switch to light mode"><svg><use href="#sun"/></svg></button>
+   <a class="github" href="https://github.com/advatekcommunitylabs" target="_blank" rel="noopener" aria-label="Advatek Community Labs on GitHub"><svg><use href="#github"/></svg><span>GitHub</span><svg class="sm"><use href="#ext"/></svg></a>
+   <button class="icon" id="toggle" aria-expanded="false" aria-controls="nav" aria-label="Open navigation"><svg><use href="#menu"/></svg></button>
+  </div>
+ </div>
+</header>
+<main>
+ <section id="overview" class="wrap">
+  <div class="hero">
+   <div class="intro">
+    <h1>PixLite<sup>®</sup> Mk3<br>DAW Plug-in</h1>
+    <p>Trigger SHOWTime scenes from your DAW and draw brightness curves alongside your music.</p>
+    <div class="actions">
+     <button class="btn primary" id="demo"><svg><use href="#play"/></svg>Watch the session</button>
+     <a class="btn" href="#downloads">Request beta access<svg><use href="#arr"/></svg></a>
+    </div>
+   </div>
+   <figure class="cover">
+    <button class="collage" data-projects aria-label="Explore the lighting projects pictured"><img src="./assets/sanctuary.jpg" width="2560" height="1440" alt="A performer framed by red and cyan pixel bars at Sanctuary, Adelaide Fringe." fetchpriority="high"></button>
+    <figcaption>Sanctuary, Adelaide Fringe <button data-projects>View projects <svg class="sm"><use href="#arr"/></svg></button></figcaption>
+   </figure>
+  </div>
+  <section id="timeline" aria-labelledby="takeTitle">
+   <div class="take-head">
+    <h2 id="takeTitle">Afterglow in Waveform 14</h2>
+    <span>48 seconds · 120 BPM · Grime instrumental</span>
+   </div>
+   <video id="take" controls playsinline preload="metadata" poster="./assets/film.png" aria-describedby="takeDesc" src="./assets/afterglow.mp4?mix=grime"></video>
+   <div class="chapters" role="group" aria-label="Jump to a song section">
+    <button data-time="0">Intro</button><button data-time="8">Groove</button><button data-time="16">Build</button><button data-time="24">Break</button><button data-time="32">Drop</button><button data-time="44">Outro</button>
+   </div>
+   <p id="takeDesc">Fold lights the centre grid. Dots runs the outer chevrons. Watch <button class="textlink" data-burst="14">Ice Dust at 0:15</button> or <button class="textlink" data-burst="30">Gold Dust at 0:31</button> flash across the centre for one second.</p>
+   <p class="small provenance">The plug-in windows show a live run with an E16-S and an A4-S. The LED preview uses the Studio scenes and measured controller levels. The timeline shows a replay of the original edit. The grime instrumental was added to the video afterwards. <button class="textlink" data-video="hardware">Watch Waveform without the LED preview</button></p>
+   <div class="frames">
+    <button data-photo="tracks"><img src="./assets/tracks.png" loading="lazy" alt="Fold and Dots MIDI clips and intensity automation in Waveform"><span>Scene clips and intensity</span></button>
+    <button data-photo="armed"><img src="./assets/armed.png" loading="lazy" alt="PixLite Mk3 showing an accepted cue and intensity"><span>Inside the plug-in</span></button>
+    <button data-photo="waveform"><img src="./assets/waveform.png" loading="lazy" alt="Waveform arrangement with both lighting tracks"><span>Full arrangement</span></button>
+   </div>
+   <a class="see-editor" href="#start">Follow this moment in the plug-in <svg class="sm"><use href="#arr"/></svg></a>
+  </section>
+  <div class="studio" id="projects">
+   <div>
+    <h2>Try the Studio projects</h2>
+    <p>Download either project and open the JSON file in <a href="https://www.advateklighting.com/en-us/tools/showtime-studio" target="_blank" rel="noopener">SHOWTime Studio</a>. These projects use 32 RGB pixels per output. Adapt the patch to your lights before exporting. The ZIP includes all ten scenes and their cue times.</p>
+    <p class="small">In Fold, open 06 Gold twinkle and change Colour B on the Twinkle clip. At 120 BPM, the one-second burst fills two beats.</p>
+    <button class="textlink" data-video="afterglow">Watch the Waveform session <svg><use href="#play"/></svg></button>
+   </div>
+   <div class="files">
+    <a download href="./downloads/Afterglow-Fold.json"><span><b>Fold</b>Centre grid · 512 pixels · 6 scenes</span><strong>JSON <svg><use href="#down"/></svg></strong></a>
+    <a download href="./downloads/Afterglow-Dots.json"><span><b>Dots</b>Outer chevrons · 128 pixels · 4 scenes</span><strong>JSON <svg><use href="#down"/></svg></strong></a>
+    <a download href="./downloads/Afterglow-Studio.zip"><span><b>Both projects</b>10 rendered scenes, map and cue sheet</span><strong>ZIP <svg><use href="#down"/></svg></strong></a>
+   </div>
+  </div>
+ </section>
+ <section class="band" id="start">
+  <div class="wrap split">
+   <div><h2>Your first cue</h2>
+    <p>Try a cue with the built-in mock controller. In the recording, switch between Fold and Dots to follow the same beat on each track.</p>
+    <div class="steps" id="steps">
+     <details open><summary>Install the plug-in</summary><p>Check <a href="#downloads">platform availability</a> first. With a compatible build installed, rescan VST3 plug-ins in your DAW. Insert <b>PixLite Mk3</b> as an effect on an active audio track. Use a spare copy of your project.</p></details>
+     <details><summary>Choose a scene</summary><p>Select <b>Stage left (mock)</b>, <b>Cue + intensity</b> and <b>Intro.scn</b>. Set playback to Once and intensity to 20%. Press Arm mock, then Play Now. Look for one accepted cue. Disarm before editing.</p></details>
+     <details><summary>Place it on the beat</summary><p>Start with Trigger off at bar 1. Step it on at bar 2, then off one beat later. Set Intensity to 20% at bar 2, 60% at bar 4 and 20% at bar 5. Arm the mock and play from bar 1. Stop and disarm.</p></details>
+     <details><summary>Connect your lights</summary><p>Prepare a scene in <a href="https://www.advateklighting.com/en-us/tools/showtime-studio">SHOWTime Studio</a> and save it to the controller’s microSD card. With the rig ready, use Find, select the controller and Connect. Select your file. A new instance starts at 100%. Check the starting level and the entire envelope before arming. Start low and verify the result on the lights.</p></details>
+    </div>
+   </div>
+   <figure class="editor">
+    <video id="windowClip" data-track="fold" width="812" height="598" muted playsinline controls preload="metadata" aria-label="Recorded Waveform session. Select Fold or Dots to follow its cues and brightness." src="./assets/output.mp4"></video>
+    <div class="clip-tools" hidden>
+     <button class="icon" id="clipPlay" aria-label="Play editor recording"><svg><use href="#play"/></svg></button>
+     <input id="clipSeek" type="range" min="0" max="48" value="0" step="0.1" aria-label="Seek editor recording">
+     <button data-camera="fold">Fold</button><button data-camera="dots">Dots</button>
+     <button class="icon" id="expandClip" aria-label="Enlarge recording"><svg viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M4 15v5h5M20 15v5h-5"/></svg></button>
+    </div>
+    <figcaption>Waveform 14 · VST3 · E16-S and A4-S</figcaption>
+   </figure>
+  </div>
+ </section>
+ <section class="wrap pad" id="tutorials">
+  <h2>Build your live set</h2>
+  <p>Each guide takes about a minute.</p>
+  <div id="guides"></div>
+ </section>
+ <section class="band" id="downloads"><div class="wrap split">
+  <div><h2>Plug-in availability</h2><p>We’re looking for musicians to test PixLite Mk3. Public installers will appear here once testing is complete. Try the <a href="#timeline">Waveform recording</a> or <a href="#projects">download the Studio projects</a>.</p>
+   <button class="textlink" data-video="output">Watch both VST3 windows <svg><use href="#play"/></svg></button>
+  </div>
+  <div><ul id="builds"></ul>
+   <p class="small">Interested in testing? Email <a href="mailto:support@advateklighting.com?subject=PixLite%20Mk3%20plug-in%20beta">support@advateklighting.com</a> or <a href="https://www.advateklighting.com/contact">contact Advatek</a> with your operating system and DAW, including version numbers.</p>
+  </div>
+ </div></section>
+ <section class="wrap pad split" id="faq">
+  <div><h2>Common questions</h2><p class="community">The PixLite Mk3 DAW plug-in is in private beta at Advatek Community Labs. We plan to release the source and installers after testing.</p></div>
+  <div class="faqs">
+   <details><summary>What do I need for a live setup?</summary><p>A compatible DAW, a configured PixLite Mk3 on your network, powered pixels and an industrial microSD card for scenes and playlists. This preview targets API v1.10 and firmware 4.0.0. Test on a rehearsal rig before using any new build on stage.</p></details>
+   <details><summary>Which DAWs have been tested?</summary><p>We tested PixLite Mk3 VST3 0.5.3 on Windows x64 in Tracktion Waveform 14.0.41 with an E16-S and an A4-S running firmware 4.0.0. Testing in Ableton Live and Logic Pro is pending.</p></details>
+   <details><summary>Does SHOWTime Studio stay open?</summary><p>No. Create your pixel animation in Studio and save the scene on the controller. The PixLite plays that file. Your DAW sends cues and level changes. For larger productions, dedicated lighting and video tools can take care of wider show control.</p></details>
+   <details><summary>Can I loop or move a cue?</summary><p>Yes. In a host that routes MIDI to the effect, place or duplicate the scene clip on its lighting track. Start just before the note or Trigger step. Jumping into a held note won’t restart the file or locate it halfway through. The plug-in’s Loop option repeats the file on the controller.</p></details>
+   <details><summary>Why can’t I see my scenes?</summary><p>Disarm and check the controller, network and card. Scenes and playlists need to be in the card’s root folder. Choose Refresh. If Find misses the controller, try Enter IP. The mock has its own sample files.</p></details>
+   <details><summary>Does Disarm turn off the lights?</summary><p>No. It stops this instance sending new commands. The last look can continue. Fade to zero if needed, then stop the transport, disarm and end playback on the controller. Check the lights before leaving the rig.</p></details>
+   <details><summary>Will I need a GitHub account?</summary><p>No. Once we release the plug-in, choose your platform under Downloads to get the installer directly. The GitHub link is there for people who want to explore Community Labs projects.</p></details>
+  </div>
+ </section>
+</main>
+<footer><div class="wrap"><a href="#overview" class="brand"><img src="./assets/advatek.png" alt="Advatek Community Labs" width="540" height="200"></a><a href="https://github.com/advatekcommunitylabs">Community projects <svg class="sm"><use href="#ext"/></svg></a><a href="https://www.advateklighting.com/contact">Contact</a><a href="#overview">Back to top ↑</a></div></footer>
+<dialog id="popup" aria-labelledby="popTitle"><div class="dialog-top"><span class="eyebrow" id="popKind"></span><button class="icon" id="dismiss" aria-label="Close"><svg><use href="#close"/></svg></button></div><div id="popContent"></div></dialog>
+</body>
+</html>

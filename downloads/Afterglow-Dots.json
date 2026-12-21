@@ -1,0 +1,2053 @@
+{
+  "format": "showtime-studio-project",
+  "version": 15,
+  "timelinePolicy": "sequential-tracks",
+  "setup": {
+    "controllerProfileSelected": true,
+    "outputMapCreated": true,
+    "outputConfigurationDirty": false,
+    "addressingSource": "automatic-capacity",
+    "gettingStarted": {
+      "enabled": true,
+      "collapsed": false,
+      "completed": []
+    }
+  },
+  "metadata": {
+    "id": "project-d379db8f-2bf1-429d-8eac-4ea0ad039f2a",
+    "name": "Afterglow | Dots",
+    "revision": 1,
+    "createdAt": "2026-12-20T22:16:04.457Z",
+    "updatedAt": "2026-12-20T22:16:04.457Z",
+    "createdWith": "1.1.0-beta.63 (beta)",
+    "lastSavedWith": "1.1.0-beta.63 (beta)"
+  },
+  "hardwareSync": null,
+  "activeControllerId": "controller-1",
+  "controllers": [
+    {
+      "id": "controller-1",
+      "name": "Dots",
+      "product": "PixLite A4-S Mk3",
+      "host": "",
+      "apiVersion": "v1.9",
+      "basePorts": 4,
+      "expanded": false,
+      "pixelProtocol": "",
+      "frequencyKhz": 0,
+      "colorType": "RGB",
+      "bitDepth": "8Bit",
+      "colorOrder": "RGB",
+      "outputs": [
+        {
+          "id": "controller-1:output-1",
+          "index": 0,
+          "label": "Output 1",
+          "maxPixels": null,
+          "configuredPixels": 32,
+          "startUniverse": 17,
+          "startChannel": 1
+        },
+        {
+          "id": "controller-1:output-2",
+          "index": 1,
+          "label": "Output 2",
+          "maxPixels": null,
+          "configuredPixels": 32,
+          "startUniverse": 18,
+          "startChannel": 1
+        },
+        {
+          "id": "controller-1:output-3",
+          "index": 2,
+          "label": "Output 3",
+          "maxPixels": null,
+          "configuredPixels": 32,
+          "startUniverse": 19,
+          "startChannel": 1
+        },
+        {
+          "id": "controller-1:output-4",
+          "index": 3,
+          "label": "Output 4",
+          "maxPixels": null,
+          "configuredPixels": 32,
+          "startUniverse": 20,
+          "startChannel": 1
+        }
+      ],
+      "microSd": {
+        "present": false,
+        "filesystem": null,
+        "speedClass": null,
+        "usedBytes": null,
+        "availableBytes": null
+      },
+      "files": [],
+      "lastSeenAt": null
+    }
+  ],
+  "assignments": [
+    {
+      "sectionId": "s1",
+      "controllerId": "controller-1",
+      "outputId": "controller-1:output-1",
+      "order": 0
+    },
+    {
+      "sectionId": "s2",
+      "controllerId": "controller-1",
+      "outputId": "controller-1:output-1",
+      "order": 1
+    },
+    {
+      "sectionId": "s3",
+      "controllerId": "controller-1",
+      "outputId": "controller-1:output-1",
+      "order": 2
+    },
+    {
+      "sectionId": "s4",
+      "controllerId": "controller-1",
+      "outputId": "controller-1:output-1",
+      "order": 3
+    },
+    {
+      "sectionId": "s5",
+      "controllerId": "controller-1",
+      "outputId": "controller-1:output-2",
+      "order": 0
+    },
+    {
+      "sectionId": "s6",
+      "controllerId": "controller-1",
+      "outputId": "controller-1:output-2",
+      "order": 1
+    },
+    {
+      "sectionId": "s7",
+      "controllerId": "controller-1",
+      "outputId": "controller-1:output-2",
+      "order": 2
+    },
+    {
+      "sectionId": "s8",
+      "controllerId": "controller-1",
+      "outputId": "controller-1:output-2",
+      "order": 3
+    },
+    {
+      "sectionId": "s9",
+      "controllerId": "controller-1",
+      "outputId": "controller-1:output-3",
+      "order": 0
+    },
+    {
+      "sectionId": "s10",
+      "controllerId": "controller-1",
+      "outputId": "controller-1:output-3",
+      "order": 1
+    },
+    {
+      "sectionId": "s11",
+      "controllerId": "controller-1",
+      "outputId": "controller-1:output-3",
+      "order": 2
+    },
+    {
+      "sectionId": "s12",
+      "controllerId": "controller-1",
+      "outputId": "controller-1:output-3",
+      "order": 3
+    },
+    {
+      "sectionId": "s13",
+      "controllerId": "controller-1",
+      "outputId": "controller-1:output-4",
+      "order": 0
+    },
+    {
+      "sectionId": "s14",
+      "controllerId": "controller-1",
+      "outputId": "controller-1:output-4",
+      "order": 1
+    },
+    {
+      "sectionId": "s15",
+      "controllerId": "controller-1",
+      "outputId": "controller-1:output-4",
+      "order": 2
+    },
+    {
+      "sectionId": "s16",
+      "controllerId": "controller-1",
+      "outputId": "controller-1:output-4",
+      "order": 3
+    }
+  ],
+  "settings": {
+    "projectLocale": "system",
+    "productPreset": "a4",
+    "startUniverse": "17",
+    "startChannel": "1",
+    "basePorts": "4",
+    "expanded": "false",
+    "pixelProtocol": "SK6812",
+    "frequencyKhz": "0",
+    "colorType": "RGB",
+    "bitDepth": "8Bit",
+    "colorOrder": "RGB",
+    "pendingVirtualDeviceJson": "",
+    "duration": "8",
+    "fps": "60",
+    "sceneName": "Afterglow Dots",
+    "effect": "fireflies",
+    "zoom": "125",
+    "intensity": "100",
+    "complexity": "45",
+    "hueShift": "12",
+    "speed": "1",
+    "timeOffset": "0",
+    "gamma": "1",
+    "saturation": "40",
+    "contrast": "110.00000000000001",
+    "colorFilter": "hue",
+    "filterColor": "#ff8734",
+    "filterStrength": "100",
+    "wxBalance": "50",
+    "queueCrossfadeSec": "1",
+    "emitR": true,
+    "emitG": true,
+    "emitB": true,
+    "emitW": false,
+    "emitX": false,
+    "emitWxLuma": true,
+    "queueCrossfade": false,
+    "playOnBoot": false,
+    "absoluteTimelinePlayback": true
+  },
+  "strips": [
+    {
+      "id": "s1",
+      "name": "Output 1 / Run 1",
+      "count": 8,
+      "shape": "line",
+      "points": [
+        {
+          "x": 0.110986547,
+          "y": 0.02166065
+        },
+        {
+          "x": 0.197309417,
+          "y": 0.463898917
+        }
+      ],
+      "continuesToSectionId": "s2",
+      "smooth": false
+    },
+    {
+      "id": "s2",
+      "name": "Output 1 / Run 2",
+      "count": 8,
+      "shape": "line",
+      "points": [
+        {
+          "x": 0.197309417,
+          "y": 0.536101083
+        },
+        {
+          "x": 0.110986547,
+          "y": 0.97833935
+        }
+      ],
+      "continuesToSectionId": "s3",
+      "smooth": false
+    },
+    {
+      "id": "s3",
+      "name": "Output 1 / Run 3",
+      "count": 8,
+      "shape": "line",
+      "points": [
+        {
+          "x": 0.162556054,
+          "y": 0.463898917
+        },
+        {
+          "x": 0.076233184,
+          "y": 0.02166065
+        }
+      ],
+      "continuesToSectionId": "s4",
+      "smooth": false
+    },
+    {
+      "id": "s4",
+      "name": "Output 1 / Run 4",
+      "count": 8,
+      "shape": "line",
+      "points": [
+        {
+          "x": 0.076233184,
+          "y": 0.97833935
+        },
+        {
+          "x": 0.162556054,
+          "y": 0.536101083
+        }
+      ],
+      "smooth": false
+    },
+    {
+      "id": "s5",
+      "name": "Output 2 / Run 1",
+      "count": 8,
+      "shape": "line",
+      "points": [
+        {
+          "x": 0.041479821,
+          "y": 0.02166065
+        },
+        {
+          "x": 0.127802691,
+          "y": 0.463898917
+        }
+      ],
+      "continuesToSectionId": "s6",
+      "smooth": false
+    },
+    {
+      "id": "s6",
+      "name": "Output 2 / Run 2",
+      "count": 8,
+      "shape": "line",
+      "points": [
+        {
+          "x": 0.127802691,
+          "y": 0.536101083
+        },
+        {
+          "x": 0.041479821,
+          "y": 0.97833935
+        }
+      ],
+      "continuesToSectionId": "s7",
+      "smooth": false
+    },
+    {
+      "id": "s7",
+      "name": "Output 2 / Run 3",
+      "count": 8,
+      "shape": "line",
+      "points": [
+        {
+          "x": 0.093049327,
+          "y": 0.463898917
+        },
+        {
+          "x": 0.006726457,
+          "y": 0.02166065
+        }
+      ],
+      "continuesToSectionId": "s8",
+      "smooth": false
+    },
+    {
+      "id": "s8",
+      "name": "Output 2 / Run 4",
+      "count": 8,
+      "shape": "line",
+      "points": [
+        {
+          "x": 0.006726457,
+          "y": 0.97833935
+        },
+        {
+          "x": 0.093049327,
+          "y": 0.536101083
+        }
+      ],
+      "smooth": false
+    },
+    {
+      "id": "s9",
+      "name": "Output 3 / Run 1",
+      "count": 8,
+      "shape": "line",
+      "points": [
+        {
+          "x": 0.958520179,
+          "y": 0.02166065
+        },
+        {
+          "x": 0.872197309,
+          "y": 0.463898917
+        }
+      ],
+      "continuesToSectionId": "s10",
+      "smooth": false
+    },
+    {
+      "id": "s10",
+      "name": "Output 3 / Run 2",
+      "count": 8,
+      "shape": "line",
+      "points": [
+        {
+          "x": 0.872197309,
+          "y": 0.536101083
+        },
+        {
+          "x": 0.958520179,
+          "y": 0.97833935
+        }
+      ],
+      "continuesToSectionId": "s11",
+      "smooth": false
+    },
+    {
+      "id": "s11",
+      "name": "Output 3 / Run 3",
+      "count": 8,
+      "shape": "line",
+      "points": [
+        {
+          "x": 0.906950673,
+          "y": 0.463898917
+        },
+        {
+          "x": 0.993273543,
+          "y": 0.02166065
+        }
+      ],
+      "continuesToSectionId": "s12",
+      "smooth": false
+    },
+    {
+      "id": "s12",
+      "name": "Output 3 / Run 4",
+      "count": 8,
+      "shape": "line",
+      "points": [
+        {
+          "x": 0.993273543,
+          "y": 0.97833935
+        },
+        {
+          "x": 0.906950673,
+          "y": 0.536101083
+        }
+      ],
+      "smooth": false
+    },
+    {
+      "id": "s13",
+      "name": "Output 4 / Run 1",
+      "count": 8,
+      "shape": "line",
+      "points": [
+        {
+          "x": 0.889013453,
+          "y": 0.02166065
+        },
+        {
+          "x": 0.802690583,
+          "y": 0.463898917
+        }
+      ],
+      "continuesToSectionId": "s14",
+      "smooth": false
+    },
+    {
+      "id": "s14",
+      "name": "Output 4 / Run 2",
+      "count": 8,
+      "shape": "line",
+      "points": [
+        {
+          "x": 0.802690583,
+          "y": 0.536101083
+        },
+        {
+          "x": 0.889013453,
+          "y": 0.97833935
+        }
+      ],
+      "continuesToSectionId": "s15",
+      "smooth": false
+    },
+    {
+      "id": "s15",
+      "name": "Output 4 / Run 3",
+      "count": 8,
+      "shape": "line",
+      "points": [
+        {
+          "x": 0.837443946,
+          "y": 0.463898917
+        },
+        {
+          "x": 0.923766816,
+          "y": 0.02166065
+        }
+      ],
+      "continuesToSectionId": "s16",
+      "smooth": false
+    },
+    {
+      "id": "s16",
+      "name": "Output 4 / Run 4",
+      "count": 8,
+      "shape": "line",
+      "points": [
+        {
+          "x": 0.923766816,
+          "y": 0.97833935
+        },
+        {
+          "x": 0.837443946,
+          "y": 0.536101083
+        }
+      ],
+      "smooth": false
+    }
+  ],
+  "stripEffectGroups": [
+    {
+      "id": "strip-group-all-strips",
+      "name": "All strips",
+      "membershipMode": "automatic-all",
+      "distributionMode": "per-strip",
+      "colour": "#f15a2c",
+      "enabled": true,
+      "stackOrder": 0,
+      "opacity": 1,
+      "alphaMode": "black-transparent",
+      "blendMode": "add",
+      "members": [
+        {
+          "stripId": "s1",
+          "order": 0,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s2",
+          "order": 1,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s3",
+          "order": 2,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s4",
+          "order": 3,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s5",
+          "order": 4,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s6",
+          "order": 5,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s7",
+          "order": 6,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s8",
+          "order": 7,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s9",
+          "order": 8,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s10",
+          "order": 9,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s11",
+          "order": 10,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s12",
+          "order": 11,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s13",
+          "order": 12,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s14",
+          "order": 13,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s15",
+          "order": 14,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s16",
+          "order": 15,
+          "reversed": false,
+          "virtualGapAfter": 0
+        }
+      ]
+    },
+    {
+      "id": "g1",
+      "name": "Outer arrows",
+      "membershipMode": "manual",
+      "distributionMode": "continuous",
+      "colour": "#f15a2c",
+      "enabled": true,
+      "stackOrder": 1,
+      "opacity": 1,
+      "alphaMode": "black-transparent",
+      "blendMode": "add",
+      "members": [
+        {
+          "stripId": "s1",
+          "order": 0,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s2",
+          "order": 1,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s3",
+          "order": 2,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s4",
+          "order": 3,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s13",
+          "order": 4,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s14",
+          "order": 5,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s15",
+          "order": 6,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s16",
+          "order": 7,
+          "reversed": false,
+          "virtualGapAfter": 0
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "name": "Inner arrows",
+      "membershipMode": "manual",
+      "distributionMode": "continuous",
+      "colour": "#f15a2c",
+      "enabled": true,
+      "stackOrder": 2,
+      "opacity": 1,
+      "alphaMode": "black-transparent",
+      "blendMode": "add",
+      "members": [
+        {
+          "stripId": "s5",
+          "order": 0,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s6",
+          "order": 1,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s7",
+          "order": 2,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s8",
+          "order": 3,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s9",
+          "order": 4,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s10",
+          "order": 5,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s11",
+          "order": 6,
+          "reversed": false,
+          "virtualGapAfter": 0
+        },
+        {
+          "stripId": "s12",
+          "order": 7,
+          "reversed": false,
+          "virtualGapAfter": 0
+        }
+      ]
+    }
+  ],
+  "customMathWaveforms": [],
+  "plates": [
+    {
+      "id": "plate-1",
+      "name": "Base",
+      "enabled": true,
+      "displayColor": "#3546c7",
+      "sizing": "fixed",
+      "region": {
+        "x": 0.5,
+        "y": 0.5,
+        "width": 1,
+        "height": 1,
+        "rotation": 0,
+        "feather": 0
+      },
+      "opacity": 1,
+      "alphaMode": "black-transparent",
+      "blendMode": "normal",
+      "visual": {
+        "effect": "fireflies",
+        "params": {
+          "zoom": 1.25,
+          "intensity": 1,
+          "complexity": 0.45,
+          "hueShift": 0.12,
+          "filter": "hue",
+          "filterColor": "#ff8734",
+          "filterStrength": 1,
+          "saturation": 0.4,
+          "contrast": 1.1,
+          "speed": 1,
+          "timeOffset": 0,
+          "gamma": 1
+        },
+        "emitters": {
+          "R": true,
+          "G": true,
+          "B": true,
+          "W": false,
+          "X": false
+        },
+        "wxLuma": true,
+        "wxBalance": 0.5,
+        "duration": 8
+      }
+    },
+    {
+      "id": "plate-2",
+      "name": "Left",
+      "enabled": true,
+      "displayColor": "#8456ff",
+      "sizing": "fixed",
+      "region": {
+        "x": 0.18,
+        "y": 0.5,
+        "width": 0.45,
+        "height": 1.45,
+        "rotation": -15,
+        "feather": 0.18
+      },
+      "opacity": 1,
+      "alphaMode": "black-transparent",
+      "blendMode": "add",
+      "visual": {
+        "effect": "lava",
+        "params": {
+          "zoom": 0.72,
+          "intensity": 1,
+          "complexity": 0.48,
+          "hueShift": 0.12,
+          "filter": "hue",
+          "filterColor": "#ff4289",
+          "filterStrength": 1,
+          "saturation": 1,
+          "contrast": 1.2,
+          "speed": 1,
+          "timeOffset": 0,
+          "gamma": 1
+        },
+        "emitters": {
+          "R": true,
+          "G": true,
+          "B": true,
+          "W": false,
+          "X": false
+        },
+        "wxLuma": true,
+        "wxBalance": 0.5,
+        "duration": 8
+      }
+    },
+    {
+      "id": "plate-3",
+      "name": "Right",
+      "enabled": true,
+      "displayColor": "#1bdaba",
+      "sizing": "fixed",
+      "region": {
+        "x": 0.82,
+        "y": 0.5,
+        "width": 0.45,
+        "height": 1.45,
+        "rotation": 15,
+        "feather": 0.18
+      },
+      "opacity": 1,
+      "alphaMode": "black-transparent",
+      "blendMode": "add",
+      "visual": {
+        "effect": "lava",
+        "params": {
+          "zoom": 0.72,
+          "intensity": 1,
+          "complexity": 0.48,
+          "hueShift": 0.12,
+          "filter": "hue",
+          "filterColor": "#ff4289",
+          "filterStrength": 1,
+          "saturation": 1,
+          "contrast": 1.2,
+          "speed": 1,
+          "timeOffset": 0.5,
+          "gamma": 1
+        },
+        "emitters": {
+          "R": true,
+          "G": true,
+          "B": true,
+          "W": false,
+          "X": false
+        },
+        "wxLuma": true,
+        "wxBalance": 0.5,
+        "duration": 8
+      }
+    },
+    {
+      "id": "plate-4",
+      "name": "Top",
+      "enabled": true,
+      "displayColor": "#ff8a52",
+      "sizing": "fixed",
+      "region": {
+        "x": 0.5,
+        "y": 0.24,
+        "width": 1.2,
+        "height": 0.53,
+        "rotation": 0,
+        "feather": 0.15
+      },
+      "opacity": 1,
+      "alphaMode": "black-transparent",
+      "blendMode": "add",
+      "visual": {
+        "effect": "shimmerVeil",
+        "params": {
+          "zoom": 1.3,
+          "intensity": 0.55,
+          "complexity": 0.55,
+          "hueShift": 0.12,
+          "filter": "hue",
+          "filterColor": "#363cff",
+          "filterStrength": 1,
+          "saturation": 1,
+          "contrast": 1,
+          "speed": 1,
+          "timeOffset": 0,
+          "gamma": 1
+        },
+        "emitters": {
+          "R": true,
+          "G": true,
+          "B": true,
+          "W": false,
+          "X": false
+        },
+        "wxLuma": true,
+        "wxBalance": 0.5,
+        "duration": 8
+      }
+    }
+  ],
+  "activePlateId": "plate-1",
+  "timelines": [
+    {
+      "id": "timeline-1",
+      "name": "01 Warm glow",
+      "sceneName": "01 Warm Embers",
+      "duration": 8,
+      "fps": 60,
+      "lanes": [
+        {
+          "id": "timeline-1-lane3",
+          "plateId": "plate-4",
+          "clips": [
+            {
+              "id": "timeline-1-clip3",
+              "name": "Shimmer veil",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 1,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "visual": {
+                "effect": "shimmerVeil",
+                "params": {
+                  "zoom": 1.3,
+                  "intensity": 0.55,
+                  "complexity": 0.55,
+                  "hueShift": 0.12,
+                  "filter": "hue",
+                  "filterColor": "#363cff",
+                  "filterStrength": 1,
+                  "saturation": 1,
+                  "contrast": 1,
+                  "speed": 1,
+                  "timeOffset": 0,
+                  "gamma": 1
+                },
+                "emitters": {
+                  "R": true,
+                  "G": true,
+                  "B": true,
+                  "W": false,
+                  "X": false
+                },
+                "wxLuma": true,
+                "wxBalance": 0.5,
+                "duration": 8
+              }
+            }
+          ]
+        },
+        {
+          "id": "timeline-1-lane2",
+          "plateId": "plate-3",
+          "clips": [
+            {
+              "id": "timeline-1-clip2",
+              "name": "Lava",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 1,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "visual": {
+                "effect": "lava",
+                "params": {
+                  "zoom": 0.72,
+                  "intensity": 1,
+                  "complexity": 0.48,
+                  "hueShift": 0.12,
+                  "filter": "hue",
+                  "filterColor": "#ff4289",
+                  "filterStrength": 1,
+                  "saturation": 1,
+                  "contrast": 1.2,
+                  "speed": 1,
+                  "timeOffset": 0.5,
+                  "gamma": 1
+                },
+                "emitters": {
+                  "R": true,
+                  "G": true,
+                  "B": true,
+                  "W": false,
+                  "X": false
+                },
+                "wxLuma": true,
+                "wxBalance": 0.5,
+                "duration": 8
+              }
+            }
+          ]
+        },
+        {
+          "id": "timeline-1-lane1",
+          "plateId": "plate-2",
+          "clips": [
+            {
+              "id": "timeline-1-clip1",
+              "name": "Lava",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 1,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "visual": {
+                "effect": "lava",
+                "params": {
+                  "zoom": 0.72,
+                  "intensity": 1,
+                  "complexity": 0.48,
+                  "hueShift": 0.12,
+                  "filter": "hue",
+                  "filterColor": "#ff4289",
+                  "filterStrength": 1,
+                  "saturation": 1,
+                  "contrast": 1.2,
+                  "speed": 1,
+                  "timeOffset": 0,
+                  "gamma": 1
+                },
+                "emitters": {
+                  "R": true,
+                  "G": true,
+                  "B": true,
+                  "W": false,
+                  "X": false
+                },
+                "wxLuma": true,
+                "wxBalance": 0.5,
+                "duration": 8
+              }
+            }
+          ]
+        },
+        {
+          "id": "timeline-1-lane0",
+          "plateId": "plate-1",
+          "clips": [
+            {
+              "id": "timeline-1-clip0",
+              "name": "Fireflies",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 2,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "visual": {
+                "effect": "fireflies",
+                "params": {
+                  "zoom": 1.25,
+                  "intensity": 1,
+                  "complexity": 0.45,
+                  "hueShift": 0.12,
+                  "filter": "hue",
+                  "filterColor": "#ff8734",
+                  "filterStrength": 1,
+                  "saturation": 0.4,
+                  "contrast": 1.1,
+                  "speed": 1,
+                  "timeOffset": 0,
+                  "gamma": 1
+                },
+                "emitters": {
+                  "R": true,
+                  "G": true,
+                  "B": true,
+                  "W": false,
+                  "X": false
+                },
+                "wxLuma": true,
+                "wxBalance": 0.5,
+                "duration": 8
+              }
+            }
+          ]
+        }
+      ],
+      "stripEffectLanes": [
+        {
+          "id": "timeline-1-math0",
+          "groupId": "strip-group-all-strips",
+          "clips": []
+        },
+        {
+          "id": "timeline-1-math1",
+          "groupId": "g1",
+          "clips": [
+            {
+              "id": "timeline-1-m1",
+              "name": "Sine wave",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 2,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "effect": {
+                "effect": "sine-wave",
+                "customWaveformId": null,
+                "palette": {
+                  "colourA": "#000000",
+                  "colourB": "#a13622"
+                },
+                "params": {
+                  "waveSizePixels": 32,
+                  "originOffsetPixels": 0,
+                  "angleDegrees": 0,
+                  "gradientZoom": 1,
+                  "speed": 1,
+                  "directionMode": "linear",
+                  "dutyCycle": 0.28,
+                  "softness": 0.27,
+                  "density": 0.35,
+                  "twinkleRate": 3
+                },
+                "seed": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "timeline-1-math2",
+          "groupId": "g2",
+          "clips": [
+            {
+              "id": "timeline-1-m2",
+              "name": "Chase",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 4,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "effect": {
+                "effect": "chase",
+                "customWaveformId": null,
+                "palette": {
+                  "colourA": "#000000",
+                  "colourB": "#ff8734"
+                },
+                "params": {
+                  "waveSizePixels": 32,
+                  "originOffsetPixels": 8,
+                  "angleDegrees": 0,
+                  "gradientZoom": 1,
+                  "speed": 1,
+                  "directionMode": "linear",
+                  "dutyCycle": 0.28,
+                  "softness": 0.27,
+                  "density": 0.35,
+                  "twinkleRate": 3
+                },
+                "seed": 1
+              }
+            }
+          ]
+        }
+      ],
+      "sceneTrack": {
+        "id": "scene-0",
+        "clips": []
+      }
+    },
+    {
+      "id": "timeline-2",
+      "name": "02 Colour chase",
+      "sceneName": "02 Prism Chase",
+      "duration": 8,
+      "fps": 60,
+      "lanes": [
+        {
+          "id": "timeline-2-lane3",
+          "plateId": "plate-4",
+          "clips": [
+            {
+              "id": "timeline-2-clip3",
+              "name": "Halo",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 2,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "visual": {
+                "effect": "halo",
+                "params": {
+                  "zoom": 0.8,
+                  "intensity": 1,
+                  "complexity": 0.55,
+                  "hueShift": 0.12,
+                  "filter": "hue",
+                  "filterColor": "#15dfff",
+                  "filterStrength": 1,
+                  "saturation": 1,
+                  "contrast": 1.2,
+                  "speed": 1,
+                  "timeOffset": 0,
+                  "gamma": 1
+                },
+                "emitters": {
+                  "R": true,
+                  "G": true,
+                  "B": true,
+                  "W": false,
+                  "X": false
+                },
+                "wxLuma": true,
+                "wxBalance": 0.5,
+                "duration": 8
+              }
+            }
+          ]
+        },
+        {
+          "id": "timeline-2-lane2",
+          "plateId": "plate-3",
+          "clips": [
+            {
+              "id": "timeline-2-clip2",
+              "name": "Comet",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 4,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "visual": {
+                "effect": "comet",
+                "params": {
+                  "zoom": 0.84,
+                  "intensity": 1,
+                  "complexity": 0.7,
+                  "hueShift": 0.12,
+                  "filter": "hue",
+                  "filterColor": "#a534ff",
+                  "filterStrength": 1,
+                  "saturation": 1,
+                  "contrast": 1.1,
+                  "speed": 1,
+                  "timeOffset": 0.5,
+                  "gamma": 1
+                },
+                "emitters": {
+                  "R": true,
+                  "G": true,
+                  "B": true,
+                  "W": false,
+                  "X": false
+                },
+                "wxLuma": true,
+                "wxBalance": 0.5,
+                "duration": 8
+              }
+            }
+          ]
+        },
+        {
+          "id": "timeline-2-lane1",
+          "plateId": "plate-2",
+          "clips": [
+            {
+              "id": "timeline-2-clip1",
+              "name": "Comet",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 4,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "visual": {
+                "effect": "comet",
+                "params": {
+                  "zoom": 0.84,
+                  "intensity": 1,
+                  "complexity": 0.7,
+                  "hueShift": 0.12,
+                  "filter": "hue",
+                  "filterColor": "#a534ff",
+                  "filterStrength": 1,
+                  "saturation": 1,
+                  "contrast": 1.1,
+                  "speed": 1,
+                  "timeOffset": 0,
+                  "gamma": 1
+                },
+                "emitters": {
+                  "R": true,
+                  "G": true,
+                  "B": true,
+                  "W": false,
+                  "X": false
+                },
+                "wxLuma": true,
+                "wxBalance": 0.5,
+                "duration": 8
+              }
+            }
+          ]
+        },
+        {
+          "id": "timeline-2-lane0",
+          "plateId": "plate-1",
+          "clips": [
+            {
+              "id": "timeline-2-clip0",
+              "name": "Ribbons",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 2,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "visual": {
+                "effect": "ribbons",
+                "params": {
+                  "zoom": 0.76,
+                  "intensity": 1,
+                  "complexity": 0.55,
+                  "hueShift": 0.12,
+                  "filter": "hue",
+                  "filterColor": "#363cff",
+                  "filterStrength": 1,
+                  "saturation": 1,
+                  "contrast": 1.1,
+                  "speed": 1,
+                  "timeOffset": 0,
+                  "gamma": 1
+                },
+                "emitters": {
+                  "R": true,
+                  "G": true,
+                  "B": true,
+                  "W": false,
+                  "X": false
+                },
+                "wxLuma": true,
+                "wxBalance": 0.5,
+                "duration": 8
+              }
+            }
+          ]
+        }
+      ],
+      "stripEffectLanes": [
+        {
+          "id": "timeline-2-math0",
+          "groupId": "strip-group-all-strips",
+          "clips": []
+        },
+        {
+          "id": "timeline-2-math1",
+          "groupId": "g1",
+          "clips": [
+            {
+              "id": "timeline-2-m1",
+              "name": "Chase",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 8,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "effect": {
+                "effect": "chase",
+                "customWaveformId": null,
+                "palette": {
+                  "colourA": "#000000",
+                  "colourB": "#15dfff"
+                },
+                "params": {
+                  "waveSizePixels": 32,
+                  "originOffsetPixels": 0,
+                  "angleDegrees": 0,
+                  "gradientZoom": 1,
+                  "speed": 1,
+                  "directionMode": "linear",
+                  "dutyCycle": 0.28,
+                  "softness": 0.27,
+                  "density": 0.35,
+                  "twinkleRate": 3
+                },
+                "seed": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "timeline-2-math2",
+          "groupId": "g2",
+          "clips": [
+            {
+              "id": "timeline-2-m2",
+              "name": "Chase",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 8,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "effect": {
+                "effect": "chase",
+                "customWaveformId": null,
+                "palette": {
+                  "colourA": "#000000",
+                  "colourB": "#bc70ff"
+                },
+                "params": {
+                  "waveSizePixels": 32,
+                  "originOffsetPixels": 8,
+                  "angleDegrees": 0,
+                  "gradientZoom": 1,
+                  "speed": 1,
+                  "directionMode": "linear",
+                  "dutyCycle": 0.28,
+                  "softness": 0.27,
+                  "density": 0.35,
+                  "twinkleRate": 3
+                },
+                "seed": 1
+              }
+            }
+          ]
+        }
+      ],
+      "sceneTrack": {
+        "id": "scene-1",
+        "clips": []
+      }
+    },
+    {
+      "id": "timeline-3",
+      "name": "03 White lift",
+      "sceneName": "03 Silver Lift",
+      "duration": 8,
+      "fps": 60,
+      "lanes": [
+        {
+          "id": "timeline-3-lane3",
+          "plateId": "plate-4",
+          "clips": [
+            {
+              "id": "timeline-3-clip3",
+              "name": "Twinkle",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 2,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "visual": {
+                "effect": "twinkle",
+                "params": {
+                  "zoom": 1.1,
+                  "intensity": 1,
+                  "complexity": 0.42,
+                  "hueShift": 0.12,
+                  "filter": "hue",
+                  "filterColor": "#94fcff",
+                  "filterStrength": 1,
+                  "saturation": 0.55,
+                  "contrast": 1.1,
+                  "speed": 1,
+                  "timeOffset": 0,
+                  "gamma": 1
+                },
+                "emitters": {
+                  "R": true,
+                  "G": true,
+                  "B": true,
+                  "W": false,
+                  "X": false
+                },
+                "wxLuma": true,
+                "wxBalance": 0.5,
+                "duration": 8
+              }
+            }
+          ]
+        },
+        {
+          "id": "timeline-3-lane2",
+          "plateId": "plate-3",
+          "clips": [
+            {
+              "id": "timeline-3-clip2",
+              "name": "Polar",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 2,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "visual": {
+                "effect": "polar",
+                "params": {
+                  "zoom": 0.8,
+                  "intensity": 1,
+                  "complexity": 0.38,
+                  "hueShift": 0.12,
+                  "filter": "hue",
+                  "filterColor": "#15dfff",
+                  "filterStrength": 1,
+                  "saturation": 1,
+                  "contrast": 1.35,
+                  "speed": 1,
+                  "timeOffset": 0.5,
+                  "gamma": 1
+                },
+                "emitters": {
+                  "R": true,
+                  "G": true,
+                  "B": true,
+                  "W": false,
+                  "X": false
+                },
+                "wxLuma": true,
+                "wxBalance": 0.5,
+                "duration": 8
+              }
+            }
+          ]
+        },
+        {
+          "id": "timeline-3-lane1",
+          "plateId": "plate-2",
+          "clips": [
+            {
+              "id": "timeline-3-clip1",
+              "name": "Polar",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 2,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "visual": {
+                "effect": "polar",
+                "params": {
+                  "zoom": 0.8,
+                  "intensity": 1,
+                  "complexity": 0.38,
+                  "hueShift": 0.12,
+                  "filter": "hue",
+                  "filterColor": "#15dfff",
+                  "filterStrength": 1,
+                  "saturation": 1,
+                  "contrast": 1.35,
+                  "speed": 1,
+                  "timeOffset": 0,
+                  "gamma": 1
+                },
+                "emitters": {
+                  "R": true,
+                  "G": true,
+                  "B": true,
+                  "W": false,
+                  "X": false
+                },
+                "wxLuma": true,
+                "wxBalance": 0.5,
+                "duration": 8
+              }
+            }
+          ]
+        },
+        {
+          "id": "timeline-3-lane0",
+          "plateId": "plate-1",
+          "clips": [
+            {
+              "id": "timeline-3-clip0",
+              "name": "Waves",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 2,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "visual": {
+                "effect": "waves",
+                "params": {
+                  "zoom": 0.92,
+                  "intensity": 1,
+                  "complexity": 0.55,
+                  "hueShift": 0.12,
+                  "filter": "hue",
+                  "filterColor": "#363cff",
+                  "filterStrength": 1,
+                  "saturation": 1,
+                  "contrast": 1.25,
+                  "speed": 1,
+                  "timeOffset": 0,
+                  "gamma": 1
+                },
+                "emitters": {
+                  "R": true,
+                  "G": true,
+                  "B": true,
+                  "W": false,
+                  "X": false
+                },
+                "wxLuma": true,
+                "wxBalance": 0.5,
+                "duration": 8
+              }
+            }
+          ]
+        }
+      ],
+      "stripEffectLanes": [
+        {
+          "id": "timeline-3-math0",
+          "groupId": "strip-group-all-strips",
+          "clips": []
+        },
+        {
+          "id": "timeline-3-math1",
+          "groupId": "g1",
+          "clips": [
+            {
+              "id": "timeline-3-m1",
+              "name": "Chase",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 8,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "effect": {
+                "effect": "chase",
+                "customWaveformId": null,
+                "palette": {
+                  "colourA": "#000000",
+                  "colourB": "#94fcff"
+                },
+                "params": {
+                  "waveSizePixels": 32,
+                  "originOffsetPixels": 0,
+                  "angleDegrees": 0,
+                  "gradientZoom": 1,
+                  "speed": 1,
+                  "directionMode": "linear",
+                  "dutyCycle": 0.28,
+                  "softness": 0.27,
+                  "density": 0.35,
+                  "twinkleRate": 3
+                },
+                "seed": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "timeline-3-math2",
+          "groupId": "g2",
+          "clips": [
+            {
+              "id": "timeline-3-m2",
+              "name": "Triangle wave",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 4,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "effect": {
+                "effect": "triangle-wave",
+                "customWaveformId": null,
+                "palette": {
+                  "colourA": "#000000",
+                  "colourB": "#636aff"
+                },
+                "params": {
+                  "waveSizePixels": 32,
+                  "originOffsetPixels": 8,
+                  "angleDegrees": 0,
+                  "gradientZoom": 1,
+                  "speed": 1,
+                  "directionMode": "linear",
+                  "dutyCycle": 0.28,
+                  "softness": 0.27,
+                  "density": 0.35,
+                  "twinkleRate": 3
+                },
+                "seed": 1
+              }
+            }
+          ]
+        }
+      ],
+      "sceneTrack": {
+        "id": "scene-2",
+        "clips": []
+      }
+    },
+    {
+      "id": "timeline-4",
+      "name": "04 Embers",
+      "sceneName": "04 Echo Sparks",
+      "duration": 8,
+      "fps": 60,
+      "lanes": [
+        {
+          "id": "timeline-4-lane3",
+          "plateId": "plate-4",
+          "clips": [
+            {
+              "id": "timeline-4-clip3",
+              "name": "Twinkle",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 1,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "visual": {
+                "effect": "twinkle",
+                "params": {
+                  "zoom": 1.1,
+                  "intensity": 0.29,
+                  "complexity": 0.42,
+                  "hueShift": 0.12,
+                  "filter": "hue",
+                  "filterColor": "#a534ff",
+                  "filterStrength": 1,
+                  "saturation": 0.55,
+                  "contrast": 1.1,
+                  "speed": 1,
+                  "timeOffset": 0,
+                  "gamma": 1
+                },
+                "emitters": {
+                  "R": true,
+                  "G": true,
+                  "B": true,
+                  "W": false,
+                  "X": false
+                },
+                "wxLuma": true,
+                "wxBalance": 0.5,
+                "duration": 8
+              }
+            }
+          ]
+        },
+        {
+          "id": "timeline-4-lane2",
+          "plateId": "plate-3",
+          "clips": [
+            {
+              "id": "timeline-4-clip2",
+              "name": "Lava",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 1,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "visual": {
+                "effect": "lava",
+                "params": {
+                  "zoom": 0.72,
+                  "intensity": 0.9,
+                  "complexity": 0.48,
+                  "hueShift": 0.12,
+                  "filter": "hue",
+                  "filterColor": "#ff8734",
+                  "filterStrength": 1,
+                  "saturation": 1,
+                  "contrast": 1.35,
+                  "speed": 1,
+                  "timeOffset": 0.5,
+                  "gamma": 1
+                },
+                "emitters": {
+                  "R": true,
+                  "G": true,
+                  "B": true,
+                  "W": false,
+                  "X": false
+                },
+                "wxLuma": true,
+                "wxBalance": 0.5,
+                "duration": 8
+              }
+            }
+          ]
+        },
+        {
+          "id": "timeline-4-lane1",
+          "plateId": "plate-2",
+          "clips": [
+            {
+              "id": "timeline-4-clip1",
+              "name": "Lava",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 1,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "visual": {
+                "effect": "lava",
+                "params": {
+                  "zoom": 0.72,
+                  "intensity": 0.9,
+                  "complexity": 0.48,
+                  "hueShift": 0.12,
+                  "filter": "hue",
+                  "filterColor": "#ff8734",
+                  "filterStrength": 1,
+                  "saturation": 1,
+                  "contrast": 1.35,
+                  "speed": 1,
+                  "timeOffset": 0,
+                  "gamma": 1
+                },
+                "emitters": {
+                  "R": true,
+                  "G": true,
+                  "B": true,
+                  "W": false,
+                  "X": false
+                },
+                "wxLuma": true,
+                "wxBalance": 0.5,
+                "duration": 8
+              }
+            }
+          ]
+        },
+        {
+          "id": "timeline-4-lane0",
+          "plateId": "plate-1",
+          "clips": [
+            {
+              "id": "timeline-4-clip0",
+              "name": "Fireflies",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 1,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "visual": {
+                "effect": "fireflies",
+                "params": {
+                  "zoom": 1.25,
+                  "intensity": 0.27,
+                  "complexity": 0.45,
+                  "hueShift": 0.12,
+                  "filter": "hue",
+                  "filterColor": "#ff5230",
+                  "filterStrength": 1,
+                  "saturation": 0.4,
+                  "contrast": 1.1,
+                  "speed": 1,
+                  "timeOffset": 0,
+                  "gamma": 1
+                },
+                "emitters": {
+                  "R": true,
+                  "G": true,
+                  "B": true,
+                  "W": false,
+                  "X": false
+                },
+                "wxLuma": true,
+                "wxBalance": 0.5,
+                "duration": 8
+              }
+            }
+          ]
+        }
+      ],
+      "stripEffectLanes": [
+        {
+          "id": "timeline-4-math0",
+          "groupId": "strip-group-all-strips",
+          "clips": []
+        },
+        {
+          "id": "timeline-4-math1",
+          "groupId": "g1",
+          "clips": [
+            {
+              "id": "timeline-4-m1",
+              "name": "Chase",
+              "start": 0,
+              "duration": 8,
+              "timingMode": "repetitions",
+              "repetitions": 2,
+              "fadeIn": 0,
+              "fadeOut": 0,
+              "effect": {
+                "effect": "chase",
+                "customWaveformId": null,
+                "palette": {
+                  "colourA": "#000000",
+                  "colourB": "#ff8734"
+                },
+                "params": {
+                  "waveSizePixels": 32,
+                  "originOffsetPixels": 0,
+                  "angleDegrees": 0,
+                  "gradientZoom": 1,
+                  "speed": 1,
+                  "directionMode": "linear",
+                  "dutyCycle": 0.28,
+                  "softness": 0.27,
+                  "density": 0.35,
+                  "twinkleRate": 3
+                },
+                "seed": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "timeline-4-math2",
+          "groupId": "g2",
+          "clips": [
+            {
+              "id": "timeline-4-m2",
+              "name": "Sine wave",
+              "start": 0,
+              "duration": 6,
+              "timingMode": "repetitions",
+              "repetitions": 2,
+              "fadeIn": 0.33,
+              "fadeOut": 0.33,
+              "effect": {
+                "effect": "sine-wave",
+                "customWaveformId": null,
+                "palette": {
+                  "colourA": "#000000",
+                  "colourB": "#481527"
+                },
+                "params": {
+                  "waveSizePixels": 32,
+                  "originOffsetPixels": 8,
+                  "angleDegrees": 0,
+                  "gradientZoom": 1,
+                  "speed": 1,
+                  "directionMode": "linear",
+                  "dutyCycle": 0.28,
+                  "softness": 0.27,
+                  "density": 0.35,
+                  "twinkleRate": 3
+                },
+                "seed": 1
+              }
+            },
+            {
+              "id": "return",
+              "name": "Two second lift",
+              "start": 6,
+              "duration": 2,
+              "timingMode": "repetitions",
+              "repetitions": 4,
+              "fadeIn": 0.4,
+              "fadeOut": 0.18,
+              "effect": {
+                "effect": "chase",
+                "customWaveformId": null,
+                "palette": {
+                  "colourA": "#000000",
+                  "colourB": "#ff9459"
+                },
+                "params": {
+                  "waveSizePixels": 32,
+                  "originOffsetPixels": 0,
+                  "angleDegrees": 0,
+                  "gradientZoom": 1,
+                  "speed": 1,
+                  "directionMode": "linear",
+                  "dutyCycle": 0.22,
+                  "softness": 0.32,
+                  "density": 0.35,
+                  "twinkleRate": 3
+                },
+                "seed": 1
+              }
+            }
+          ]
+        }
+      ],
+      "sceneTrack": {
+        "id": "scene-3",
+        "clips": []
+      }
+    }
+  ],
+  "sceneAssets": [],
+  "activeTimelineId": "timeline-1",
+  "mapping": {
+    "workspace": {
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1920,
+        "maxY": 1080
+      },
+      "grid": {
+        "visible": true,
+        "snap": true,
+        "density": 10
+      }
+    },
+    "imageRegions": [],
+    "activeImageRegionId": null,
+    "imageRegionsLocked": false,
+    "outputEmitterProfiles": []
+  }
+}
